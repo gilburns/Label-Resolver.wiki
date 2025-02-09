@@ -11,8 +11,8 @@ There's not a whole lot to know about using this app.
 ## Label Resolver - Main View: ##
 <img width="1180" alt="Label-Resolver-MainView" src="https://github.com/user-attachments/assets/459fbfe1-dbb5-432b-b69a-ec9cd85fdc3a" />
 
-## Label Resolver - Error Report: (No Errors)
+## Label Resolver - Validation Report: (No Errors)
 <img width="1180" alt="Label-Resolver-NoErrors" src="https://github.com/user-attachments/assets/9d19c440-ab26-4f1b-a1b5-f868b496cd45" />
 
-## Label Resolver - Error Report: (Showing Errors)
+## Label Resolver - Validation Report: (Showing Errors)
 <img width="1180" alt="Label-Resolver-Error" src="https://github.com/user-attachments/assets/48d78ecd-0cd2-4790-a7d4-aa0ee2d308e3" />
